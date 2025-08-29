@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body>
+<nav>
+    <ul>
+        <li><a href="./index.html"><i class="ri-home-smile-2-line"></i></a></li>
+        <li><a href="./family.html"><i class="ri-group-line"></i></a></li>
+        <li><a href=""><i class="ri-shield-check-line"></i></a></li>
+        <li><a href=""><i class="ri-arrow-left-right-line"></i></a></li>
+    </ul>
+</nav>
+<div class="account">
+    <i class="ri-account-circle-line"></i>
+    <b>Temur Toshmurodov</b>
+    <p>temurtoshmurodov@gmail.com</p>
+</div>
+
+<div class="history-root">
+  <h2 class="history-head">History</h2>
+
+  <div class="history-card">
+    <div class="history-entry">
+      <div class="entry-left">
+        <div class="entry-avatar">M</div>
+        <div class="entry-info">
+          <div class="entry-title">Received — Mom</div>
+          <div class="entry-sub">Aug 29, 2025 · 14:35</div>
+        </div>
+      </div>
+      <div class="entry-right">
+        <div class="amount plus">+ £150</div>
+      </div>
+    </div>
+
+    <div class="history-entry">
+      <div class="entry-left">
+        <div class="entry-avatar">G</div>
+        <div class="entry-info">
+          <div class="entry-title">Sent — Grocery Store</div>
+          <div class="entry-sub">Aug 28, 2025 · 09:15</div>
+        </div>
+      </div>
+      <div class="entry-right">
+        <div class="amount minus">- £40</div>
+      </div>
+    </div>
+
+    <div class="history-entry">
+      <div class="entry-left">
+        <div class="entry-avatar">B</div>
+        <div class="entry-info">
+          <div class="entry-title">Sent — Brother</div>
+          <div class="entry-sub">Aug 27, 2025 · 21:50</div>
+        </div>
+      </div>
+      <div class="entry-right">
+        <div class="amount minus">- £20</div>
+      </div>
+    </div>
+
+    <div class="history-entry">
+      <div class="entry-left">
+        <div class="entry-avatar">A</div>
+        <div class="entry-info">
+          <div class="entry-title">Added Family Member — Ali</div>
+          <div class="entry-sub">Aug 25, 2025</div>
+        </div>
+      </div>
+      <div class="entry-right">
+        <div class="amount neutral">—</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+<section class="balance-section" aria-label="Account balance">
+  <div class="balance-card" role="region" aria-roledescription="card">
+    <div class="balance-left">
+      <div class="balance-meta">
+        <div class="balance-label">Total Balance</div>
+        <div id="balance-amount" class="balance-amount" aria-live="polite">£1,250.00</div>
+        <div class="balance-sub">Available across 3 cards</div>
+      </div>
+
+      <div class="balance-breakdown">
+        <div class="break-item">
+          <div class="break-name">Parent Card</div>
+          <div class="break-value">£950.00</div>
+        </div>
+        <div class="break-item">
+          <div class="break-name">Temur</div>
+          <div class="break-value">£200.00</div>
+        </div>
+        <div class="break-item">
+          <div class="break-name">Brother</div>
+          <div class="break-value">£100.00</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="balance-right">
+      <button class="btn-action send-btn" type="button" aria-label="Send money">Send</button>
+      <button class="btn-action topup-btn" type="button" aria-label="Top up">Top up</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
